@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.banner {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border: 3px solid black;
+    box-sizing: border-box;
+}
+
+.banner-box {
+    width: 500%;
+    height: 100%;
+    display: flex;
+    animation: slide 12s infinite;
+}
+
+.banner-item {
+    width: 100%;
+    height: 100%;   
+}
+
+@keyframes slide {
+    0%, 20%{transform: translateX(0);}
+
+    25%, 35%{transform: translateX(-20%);}
+
+    40%, 50%{transform: translateX(-40%);}
+
+    55%, 65%{transform: translateX(-60%);}
+
+    70%, 80%{transform: translateX(-80%);}
+
+    100%{transform: translateX(0);}
+}
+
+.item1 {
+    background-image: url(https://mblogthumb-phinf.pstatic.net/MjAyMTA3MjhfMjgx/MDAxNjI3NDU5NjYwMzIx.niwLBcqyXLwwdXLO9CQkElgAXtKSRXFW55X2INKIV5gg.YcfzSl-RTqWVT1coNx6ZZ4CRvFx_3EQoq0HHh4Kf1oAg.JPEG.canonkoreacamera/%EC%9B%90%EB%B3%B8.jpg?type=w800);
+    background-color: cornflowerblue;
+}
+
+.item2 {
+    background-image: url(https://i0.wp.com/blog.class101.net/wp-content/uploads/2024/02/Untitled-4-1.jpg);
+    background-color: darkolivegreen;
+}
+
+.item3 {
+    background-image: url(https://www.shutterstock.com/ko/blog/wp-content/uploads/sites/17/2019/03/91.jpg?w=750&h=499&crop=1);
+    background-color: beige;
+}
+
+.item4 {
+    background-image: url(https://img.freepik.com/free-photo/beautiful-tropical-beach_74190-1327.jpg?semt=ais_hybrid&w=740&q=80);
+    background-color: greenyellow;
+}
+
+.item5 {
+    background-image: url(https://media.istockphoto.com/id/1358843391/ko/%EC%82%AC%EC%A7%84/%EC%B9%B4%EB%A9%94%EB%9D%BC%EB%A5%BC-%EB%93%A4%EA%B3%A0-%EC%9E%88%EB%8A%94-%ED%95%9C-%EB%82%A8%EC%9E%90-%EC%82%AC%EC%A7%84%EC%9E%91%EA%B0%80%EA%B0%80-%EC%96%B4%EB%91%90%EC%9A%B4-%EB%B3%B5%EC%82%AC-%EA%B3%B5%EA%B0%84%EC%97%90%EC%84%9C-%EC%82%AC%EC%A7%84%EC%9D%84-%EC%B0%8D%EC%8A%B5%EB%8B%88%EB%8B%A4.jpg?s=612x612&w=0&k=20&c=azuXewJSjgOifMonWQ6s2KJGLWq1IxHVuBhrCrtoAAQ=);
+    background-color: indigo;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5); 
+  }
+  
+  
+  .modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  }
+  
+  .close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close-btn:hover,
+  .close-btn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .modal.show {
+    display: block;
+  }
